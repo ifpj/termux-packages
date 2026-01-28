@@ -8,7 +8,7 @@ TERMUX_PKG_SRCURL="https://github.com/curl/curl/releases/download/curl-${TERMUX_
 TERMUX_PKG_SHA256=fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174
 TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_UPDATE_VERSION_REGEXP="curl-\d+_\d+_\d+(?!-)"
-TERMUX_PKG_DEPENDS="libnghttp2, libnghttp3, libngtcp2 (>= 1.26.0-1), libssh2, openssl (>= 1:4.1.1), zlib, zstd"
+TERMUX_PKG_DEPENDS="libnghttp2, libnghttp3, libngtcp2 (>= 1.26.0-1), libssh2, openssl (>= 1:4.1.1), zlib, zstd, c-ares"
 TERMUX_PKG_PRE_DEPENDS="openssl (>= 1:4.1.1)"
 TERMUX_PKG_BREAKS="libcurl-dev"
 TERMUX_PKG_REPLACES="libcurl-dev"
