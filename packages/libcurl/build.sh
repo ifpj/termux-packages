@@ -30,7 +30,7 @@ TERMUX_PKG_EXTRA_CONFIGURE_ARGS="
 --with-ssl
 --with-openssl
 --with-nghttp3
---disable-ares
+--enable-ares
 "
 
 # https://github.com/termux/termux-packages/issues/15889
